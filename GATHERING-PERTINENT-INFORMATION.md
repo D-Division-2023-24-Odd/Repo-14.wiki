@@ -14,8 +14,8 @@
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |   
-|  420    |              .    |https://youtube.com/shorts/b425VXnXYhY?si=GRp76tZe| Arduino                 |The machine is fixed at one  |
-|         |                   |4GyByUi9                                          |                         | place                       |
+|  420    |              .    |https://youtube.com/shorts/b425VXnXYhY?si=GRp76tZe4GyByUi9 | Arduino        |The machine is fixed at one place |
+|         |                   |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |   
@@ -26,19 +26,22 @@
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |
-|  403    |                   ||                         |                             |
+|  403    |                   |https://youtu.be/eudffGy1EMk?si=pn_kRtfQjYd7D36i  |xy ploter                |Any type of Rangoli design can draw by machine is so simple now|
 |         |                   |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |
-|         |                   |                                                  |                         |                             |
+|         |                   |https://youtu.be/m63v-ip3ARs?si=xwFr6gov2TiaYwjp  | witblox                 |                             |
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |   
+|  4      |                   |https://youtu.be/01eMDYCo_6s?si=xT9BKnX3PM-a4_cz  |                         |It is controlled by Bluetooth.
+It has a servo motor.
+It has a rangoli roller.
+It is controlled with a smartphone|
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |   
-|         |                   |                                                  |                         |                             |   
-|         |                   |                                                  |                         |                             |
+|         |                   |https://youtu.be/W8Rcg6lYPcU?si=L5npQc0ZCd1mQgGE  |                         |                             |
 |         |                   |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |  
