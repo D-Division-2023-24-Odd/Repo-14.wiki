@@ -14,8 +14,8 @@
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |   
-|  420    |              .    |https://youtube.com/shorts/b425VXnXYhY?si=GRp76tZe4GyByUi9 | Arduino        |The machine is fixed at one place |
-|         |                   |                                                  |                         |                             |
+|  420    |Harish. Basavaraj  |https://youtube.com/shorts/b425VXnXYhY?si=GRp76tZe4GyByUi9 | Arduino        |The machine is fixed at one place |
+|         |  Aloshi           |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |   
@@ -26,7 +26,7 @@
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |
-|  403    |                   |https://youtu.be/eudffGy1EMk?si=pn_kRtfQjYd7D36i  |xy ploter                |Any type of Rangoli design can draw by machine is so simple now|
+|  403    |Dheeraj Vasant Halagi|https://youtu.be/eudffGy1EMk?si=pn_kRtfQjYd7D36i  |xy ploter              |Any type of Rangoli design can draw by machine is so simple now|
 |         |                   |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |
@@ -35,7 +35,7 @@
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |   
-|  4      |                   |https://youtu.be/01eMDYCo_6s?si=xT9BKnX3PM-a4_cz  |                         |It is controlled by Bluetooth.
+|  452    |Sharat Basavaraj Kadabi |https://youtu.be/01eMDYCo_6s?si=xT9BKnX3PM-a4_cz  |                    |It is controlled by Bluetooth.
 It has a servo motor.
 It has a rangoli roller.
 It is controlled with a smartphone|
