@@ -36,9 +36,10 @@
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |   
 |  452    |Sharat Basavaraj Kadabi |https://youtu.be/01eMDYCo_6s?si=xT9BKnX3PM-a4_cz  |                    |It is controlled by Bluetooth.
-It has a servo motor.
-It has a rangoli roller.
-It is controlled with a smartphone|
+|         |                   |                                                  |                         | It has a servo motor.
+|         |                   |                                                  |                         | It is controlled with a smartphone
+|         |                   |                                                  |                         |                             |
+|         |                   |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |   
 |         |                   |                                                  |                         |                             |   
 |         |                   |https://youtu.be/W8Rcg6lYPcU?si=L5npQc0ZCd1mQgGE  |                         |                             |
