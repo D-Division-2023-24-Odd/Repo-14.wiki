@@ -2,22 +2,26 @@ Task1- assign weight to the objective
  ---------------------------------------
 | objective            | weights|
 |----------------------|--------|
-|**SEMIAUTOMATED**     |        |
-|**ELECTRICITY SUPPLY**|        |
-|**USER FRIENDLY**     |        |
-|**MULTIPLE DESIGN**   |        | 
-|**MOTION**            |        |
+|**PORTABILITY**       |       5|
+|**SEMIAUTOMATED**     |       3|
+|**ELECTRICITY SUPPLY**|       4|
+|**USER FRIENDLY**     |       1|
+|**MULTIPLE DESIGN**   |       2| 
+
 
 
 Task2 Write pugh chart for the 4 alternative designs shown in figures 
 ---------------------------------------------------------------------
-|design objective | weights | design1 | design2 | design3 | design4 |
-|-----------------|---------|---------|---------|---------|---------|
-|**SEMIAUTOMATED**|         |         |          |        |        |
-|**ELECTRICITY SUPPLY**|         |         |          |        |        |
-|**USER FRIENDLY**        |         |         |          |        |        |
-|**MULTIPLE DESIGN** |         |         |          |        |        |
-|gripping         |         |         |          |        |        |
+|design objective      | weights | design1 | design2  | design3 | design4 |
+|----------------------|---------|---------|----------|---------|---------|
+|**PORTABILITY**       | 5       |Dutum    | --       |  +      |  ++     |
+|**SEMIAUTOMATED**     | 3       |Dutum    | -        | --      |  ++     |
+|**ELECTRICITY SUPPLY**| 4       |Dutum    | ++       |  +      |  -      |
+|**USER FRIENDLY**     | 1       |Dutum    | ++       |  +      |  +      |
+|**MULTIPLE DESIGN**   | 2       |Dutum    | +        | ++      |  --     |
+| Score(+)             |         |        0|        18|       16|       17|
+| Score(-)             |         |        0|       -10|      -10|       -8|
+|Total                 |       15|        0|         8|        6|        9|
 
 
 
