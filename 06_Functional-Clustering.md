@@ -5,13 +5,12 @@ Activity 2.1 :Functionl clustering
 --------------------------
 Activity 2.2 subsystem list
 --------------------------
-| SL.NO | Subsystem      |
-|-------|----------------|
-|  1    |                |
-|  2    |                |
-|  3    |                |
-|  4    |                |
-|  5    |                |
+| SL.NO | Subsystem          |
+|-------|--------------------|
+|  1    | Storage            |
+|  2    | User interaction   |
+|  3    | Drawing rangoli    |
+|  4    | indication         |
 
 Activity 3 interaction deatils 
 ------------------------------
@@ -19,22 +18,22 @@ Activity 3 interaction deatils
 |------------|-------------|-------------|-------------|
 |spatial     |             |             |             |
 |data        |             |             |             |
-|material    |             |             |             |
+|material    |☑️          |☑️           |             |
 
 |subsystem 2 | subsystem 2 | subsystem 3 | subsystem 4 |
 |------------|-------------|-------------|-------------|
-|spatial     |             |             |             |
+|spatial     |☑️           |             |             |
 |data        |             |             |             |
-|material    |             |             |             |
+|material    |             |☑️           |             |
 
 |subsystem 3 | subsystem 2 | subsystem 3 | subsystem 4 |
 |------------|-------------|-------------|-------------|
-|spatial     |             |             |             |
-|data        |             |             |             |
+|spatial     |☑️           |            |             |
+|data        |☑️           |☑️          |             |
 |material    |             |             |             |
 
 |subsystem 4 | subsystem 2 | subsystem 3 | subsystem 4 |
 |------------|-------------|-------------|-------------|
-|spatial     |             |             |             |
-|data        |             |             |             |
-|material    |             |             |             |
+|spatial     |☑️          |              |             |
+|data        |             |☑️           |             |
+|material    |             |              |☑️          |
