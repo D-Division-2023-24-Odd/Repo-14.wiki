@@ -51,5 +51,4 @@ Design No. | Objective         | Score Allocated| Justification for the Score|
            |Electricity supply | -4             | It works with battery|
            |User friendly      | 1              | Compartively less user friendly|
            |Multiple designs   | -4             | No the machine cant do multiple design|
-
                          
