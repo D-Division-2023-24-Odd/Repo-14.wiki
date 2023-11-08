@@ -24,27 +24,29 @@ Task2 Write pugh chart for the 4 alternative designs shown in figures
 ----------
 
 
-Task3 justification for the scores given
-----------------------------------------
-| design no | objective | score allocated | justification for the score |
-|-----------|-----------|-----------------|-----------------------------|
-|1          |**SEMIAUTOMATED**|           |                             |
-|           |**ELECTRICITY SUPPLY**|                |                             |
-|           |**USER FRIENDLY**  |                |                             |
-|           |**MULTIPLE DESIGN** |                |                             |
-|           |**MOTION**      |                 |                             |
-|2         |**SEMIAUTOMATED**|           |                             |
-|           |**ELECTRICITY SUPPLY**|                |                             |
-|           |**USER FRIENDLY** |                |                             |
-|           |**MULTIPLE DESIGN** |                |                             |
-|           |**MOTION**      |                 |                             |
-|3          |**SEMIAUTOMATED**|           |                             |
-|           |**ELECTRICITY SUPPLY**|                |                             |
-|           |**USER FRIENDLY**  |                |                             |
-|           |**MULTIPLE DESIGN** |                |                             |
-|           |**MOTION**  |                 |                             |
-|4          |**SEMIAUTOMATED**|           |                             |
-|           |**ELECTRICITY SUPPLY**|                |                             |
-|           |**USER FRIENDLY** |                |                             |
-|           |**MULTIPLE DESIGN** |                |                             |
-|           |**MOTION**|                 |                             |
+
+
+Design No. | Objective         | Score Allocated| Justification for the Score
+---------- |------------------ |----------------|-----------------------------
+1          | Portability       | Dutum          | Dutum
+           |Semiautomated      | Dutum          | Dutum
+           |Electricity supply | Dutum          | Dutum
+           |User friendly      | Dutum          | Dutum
+           |Multiple designs   | Dutum          | Dutum
+2          | Portability       | -10            | The machine is big and fixed so it is not portability
+           |Semiautomated      | -3             | The machine is fully automatic
+           |Electricity supply | 8              | It works on electricity
+           |User friendly      | 2              | It ask the user which design to drawn
+           |Multiple designs   | 2              | Yes the machine can do multiple design
+3          |Portability        | 5              | The machine is big and weight is more so it is not portability
+           |Semiautomated      | -6             | The machine is fully automatic
+           |Electricity supply | 4              | Yes the machine with direct electricity supply
+           |User friendly      | 1              | The user should sat which design to be drawn
+           |Multiple designs   | 4              | Yes the machine can do multiple design
+4          | Portability       | 10             | The machine is small in size
+           |Semiautomated      | 6              | The machine parcialy automatic
+           |Electricity supply | -4             | It works with battery
+           |User friendly      | 1              | Compartively less user friendly
+           |Multiple designs   | -4             | No the machine cant do multiple design
+
+                         
