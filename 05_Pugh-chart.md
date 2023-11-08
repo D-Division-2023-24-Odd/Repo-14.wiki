@@ -24,7 +24,7 @@ Task2 Write pugh chart for the 4 alternative designs shown in figures
 
 
 
-| Design No         -|	Objective         |	Score Allocated	Justification for the Score
+| Design No         -|	Objective         | Score Allocated |	Justification for the Score
 |--------------------|--------------------|---------------------------------------------------------------|
 |1                   |Portability         |  Dutum         |    Dutum
 |                    |Semiautomated       |  Dutum         |	Dutum
