@@ -23,10 +23,11 @@ Task2 Write pugh chart for the 4 alternative designs shown in figures
 | Score(-)             |         |        0|       -10|      -10|       -8|
 |Total                 |       15|        0|         8|        6|        9|
 
+                    Design 1                                                                            Design 2
 
 ![WhatsApp Image 2023-11-06 at 9 18 39 PM](https://github.com/D-Division-2023-24-Odd/Repo-14/assets/146361723/430da130-1d99-4a67-b8f8-a6ba0a13bb6f)
 
-
+                    Design  3                                                                           Design 4
 
 
 
