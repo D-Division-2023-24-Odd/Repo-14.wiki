@@ -20,11 +20,22 @@ Task2 Write pugh chart for the 4 alternative designs shown in figures
 |gripping         |         |         |          |        |        |
 
 
-    | Design No             |	Objective  |	Score Allocated	Justification for the Score
-1	Portability	    |  Dutum       |        Dutum
-	Semiautomated       |   Dutum      |	Dutum
-	Electricity supply  |   Dutum	   |      Dutum
-	User friendly 	    |  Dutum	   |      Dutum
+
+|D           | weights|
+|----------------------|--------|
+|**SEMIAUTOMATED**     |        |
+|**ELECTRICITY SUPPLY**|        |
+|**USER FRIENDLY**     |        |
+|**MULTIPLE DESIGN**   |        | 
+|**MOTION**            |        |
+
+
+| Design No         |	Objective  |	Score Allocated	Justification for the Score
+|-------------------|--------------|---------------------------------------------------------------|
+|Portability	    |  Dutum       |        Dutum
+|Semiautomated       |   Dutum      |	Dutum
+|Electricity supply  |   Dutum	   |      Dutum
+|User friendly 	    |  Dutum	   |      Dutum
 	Multiple designs    |  Dutum	   |       Dutum
 2	Portability	    |  -10         |	The machine is big and fixed so it is not portability
 	Semiautomated	    |   -3	   |   The machine is fully automatic
